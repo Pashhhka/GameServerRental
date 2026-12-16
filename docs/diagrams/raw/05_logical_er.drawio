@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="logical-er" name="Логическая модель">
+    <mxGraphModel dx="900" dy="1100" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="760" pageHeight="1130" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="game" value="Game" style="swimlane;html=1;startSize=32;horizontal=1;rounded=0;fillColor=#f0f0f0;swimlaneFillColor=#ffffff;strokeColor=#333333;fontColor=#111111;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;collapsible=0;container=1;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="40" width="270" height="102" />
+        </mxCell>
+        <mxCell id="game-attributes" value="&lt;div style=&quot;line-height:20px&quot;&gt;PK  id&lt;br&gt;name&lt;br&gt;deployment_template&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=11;spacingTop=3;fontSize=13;fontColor=#111111;overflow=hidden;connectable=0;whiteSpace=wrap;" vertex="1" parent="game">
+          <mxGeometry as="geometry" x="0" y="32" width="270" height="70" />
+        </mxCell>
+        <mxCell id="user" value="AppUser" style="swimlane;html=1;startSize=32;horizontal=1;rounded=0;fillColor=#f0f0f0;swimlaneFillColor=#ffffff;strokeColor=#333333;fontColor=#111111;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;collapsible=0;container=1;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="420" y="40" width="270" height="102" />
+        </mxCell>
+        <mxCell id="user-attributes" value="&lt;div style=&quot;line-height:20px&quot;&gt;PK  id&lt;br&gt;username&lt;br&gt;email&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=11;spacingTop=3;fontSize=13;fontColor=#111111;overflow=hidden;connectable=0;whiteSpace=wrap;" vertex="1" parent="user">
+          <mxGeometry as="geometry" x="0" y="32" width="270" height="70" />
+        </mxCell>
+        <mxCell id="tariff" value="Tariff" style="swimlane;html=1;startSize=32;horizontal=1;rounded=0;fillColor=#f0f0f0;swimlaneFillColor=#ffffff;strokeColor=#333333;fontColor=#111111;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;collapsible=0;container=1;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="260" width="270" height="202" />
+        </mxCell>
+        <mxCell id="tariff-attributes" value="&lt;div style=&quot;line-height:20px&quot;&gt;PK  id&lt;br&gt;FK  game_id&lt;br&gt;name&lt;br&gt;cpu&lt;br&gt;ram_mb&lt;br&gt;disk_mb&lt;br&gt;hourly_price&lt;br&gt;is_active&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=11;spacingTop=3;fontSize=13;fontColor=#111111;overflow=hidden;connectable=0;whiteSpace=wrap;" vertex="1" parent="tariff">
+          <mxGeometry as="geometry" x="0" y="32" width="270" height="170" />
+        </mxCell>
+        <mxCell id="request" value="RentalRequest" style="swimlane;html=1;startSize=32;horizontal=1;rounded=0;fillColor=#f0f0f0;swimlaneFillColor=#ffffff;strokeColor=#333333;fontColor=#111111;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;collapsible=0;container=1;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="420" y="240" width="270" height="242" />
+        </mxCell>
+        <mxCell id="request-attributes" value="&lt;div style=&quot;line-height:20px&quot;&gt;PK  id&lt;br&gt;FK  user_id&lt;br&gt;FK  tariff_id&lt;br&gt;duration_minutes&lt;br&gt;created_at&lt;br&gt;queued_at&lt;br&gt;expires_at&lt;br&gt;processed_at&lt;br&gt;status&lt;br&gt;quoted_price&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=11;spacingTop=3;fontSize=13;fontColor=#111111;overflow=hidden;connectable=0;whiteSpace=wrap;" vertex="1" parent="request">
+          <mxGeometry as="geometry" x="0" y="32" width="270" height="210" />
+        </mxCell>
+        <mxCell id="rental" value="Rental" style="swimlane;html=1;startSize=32;horizontal=1;rounded=0;fillColor=#f0f0f0;swimlaneFillColor=#ffffff;strokeColor=#333333;fontColor=#111111;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;collapsible=0;container=1;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="420" y="580" width="270" height="222" />
+        </mxCell>
+        <mxCell id="rental-attributes" value="&lt;div style=&quot;line-height:20px&quot;&gt;PK  id&lt;br&gt;FK  request_id (UQ)&lt;br&gt;reserved_cpu&lt;br&gt;reserved_ram_mb&lt;br&gt;reserved_disk_mb&lt;br&gt;started_at&lt;br&gt;ends_at&lt;br&gt;finished_at&lt;br&gt;status&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=11;spacingTop=3;fontSize=13;fontColor=#111111;overflow=hidden;connectable=0;whiteSpace=wrap;" vertex="1" parent="rental">
+          <mxGeometry as="geometry" x="0" y="32" width="270" height="190" />
+        </mxCell>
+        <mxCell id="host" value="Host" style="swimlane;html=1;startSize=32;horizontal=1;rounded=0;fillColor=#f0f0f0;swimlaneFillColor=#ffffff;strokeColor=#333333;fontColor=#111111;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;collapsible=0;container=1;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="860" width="270" height="182" />
+        </mxCell>
+        <mxCell id="host-attributes" value="&lt;div style=&quot;line-height:20px&quot;&gt;PK  id&lt;br&gt;name&lt;br&gt;address&lt;br&gt;cpu_capacity&lt;br&gt;ram_capacity_mb&lt;br&gt;disk_capacity_mb&lt;br&gt;is_active&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=11;spacingTop=3;fontSize=13;fontColor=#111111;overflow=hidden;connectable=0;whiteSpace=wrap;" vertex="1" parent="host">
+          <mxGeometry as="geometry" x="0" y="32" width="270" height="150" />
+        </mxCell>
+        <mxCell id="server" value="GameServer" style="swimlane;html=1;startSize=32;horizontal=1;rounded=0;fillColor=#f0f0f0;swimlaneFillColor=#ffffff;strokeColor=#333333;fontColor=#111111;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;collapsible=0;container=1;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="420" y="870" width="270" height="162" />
+        </mxCell>
+        <mxCell id="server-attributes" value="&lt;div style=&quot;line-height:20px&quot;&gt;PK  id&lt;br&gt;FK  rental_id (UQ)&lt;br&gt;FK  host_id&lt;br&gt;runtime_id&lt;br&gt;port&lt;br&gt;status&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=11;spacingTop=3;fontSize=13;fontColor=#111111;overflow=hidden;connectable=0;whiteSpace=wrap;" vertex="1" parent="server">
+          <mxGeometry as="geometry" x="0" y="32" width="270" height="130" />
+        </mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=none;strokeColor=#333333;strokeWidth=1.3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" source="game" target="tariff" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=13;fontColor=#111111;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e1">
+          <mxGeometry as="geometry" x="-0.75" y="0" width="1" height="1" relative="1">
+            <mxPoint x="23" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=13;fontColor=#111111;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e1">
+          <mxGeometry as="geometry" x="0.75" y="0" width="1" height="1" relative="1">
+            <mxPoint x="23" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=none;strokeColor=#333333;strokeWidth=1.3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" source="user" target="request" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=13;fontColor=#111111;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e2">
+          <mxGeometry as="geometry" x="-0.75" y="0" width="1" height="1" relative="1">
+            <mxPoint x="23" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e21" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=13;fontColor=#111111;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e2">
+          <mxGeometry as="geometry" x="0.75" y="0" width="1" height="1" relative="1">
+            <mxPoint x="23" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=none;strokeColor=#333333;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" source="tariff" target="request" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e30" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=13;fontColor=#111111;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e3">
+          <mxGeometry as="geometry" x="-0.75" y="0" width="1" height="1" relative="1">
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e31" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=13;fontColor=#111111;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e3">
+          <mxGeometry as="geometry" x="0.75" y="0" width="1" height="1" relative="1">
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=none;strokeColor=#333333;strokeWidth=1.3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" source="request" target="rental" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e40" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=13;fontColor=#111111;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e4">
+          <mxGeometry as="geometry" x="-0.75" y="0" width="1" height="1" relative="1">
+            <mxPoint x="23" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e41" value="0..1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=13;fontColor=#111111;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e4">
+          <mxGeometry as="geometry" x="0.75" y="0" width="1" height="1" relative="1">
+            <mxPoint x="23" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=none;strokeColor=#333333;strokeWidth=1.3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" source="rental" target="server" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e50" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=13;fontColor=#111111;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e5">
+          <mxGeometry as="geometry" x="-0.75" y="0" width="1" height="1" relative="1">
+            <mxPoint x="23" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e51" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=13;fontColor=#111111;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e5">
+          <mxGeometry as="geometry" x="0.75" y="0" width="1" height="1" relative="1">
+            <mxPoint x="23" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=none;strokeColor=#333333;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" source="host" target="server" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e60" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=13;fontColor=#111111;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e6">
+          <mxGeometry as="geometry" x="-0.75" y="0" width="1" height="1" relative="1">
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e61" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontSize=13;fontColor=#111111;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e6">
+          <mxGeometry as="geometry" x="0.75" y="0" width="1" height="1" relative="1">
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend" value="PK — первичный ключ; FK — внешний ключ; UQ — уникальный атрибут" style="text;html=1;align=left;fontSize=12;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="1080" width="650" height="25" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

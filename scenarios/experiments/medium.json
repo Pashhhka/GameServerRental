@@ -1,0 +1,784 @@
+{
+  "retry_minutes": 5,
+  "max_wait_minutes": 20,
+  "hosts": [
+    {
+      "id": 1,
+      "capacity": [
+        8,
+        16384,
+        204800
+      ]
+    },
+    {
+      "id": 2,
+      "capacity": [
+        4,
+        8192,
+        102400
+      ]
+    },
+    {
+      "id": 3,
+      "capacity": [
+        12,
+        24576,
+        307200
+      ]
+    }
+  ],
+  "tariffs": [
+    {
+      "id": 1,
+      "game": "Minecraft",
+      "resources": [
+        2,
+        4096,
+        20480
+      ],
+      "hourly_price": 5
+    },
+    {
+      "id": 2,
+      "game": "Rust",
+      "resources": [
+        4,
+        12288,
+        51200
+      ],
+      "hourly_price": 15
+    },
+    {
+      "id": 3,
+      "game": "Generic",
+      "resources": [
+        4,
+        6144,
+        40960
+      ],
+      "hourly_price": 8
+    }
+  ],
+  "requests": [
+    {
+      "id": 1,
+      "tariff_id": 3,
+      "arrival": 0,
+      "duration": 15
+    },
+    {
+      "id": 2,
+      "tariff_id": 1,
+      "arrival": 5,
+      "duration": 45
+    },
+    {
+      "id": 3,
+      "tariff_id": 1,
+      "arrival": 10,
+      "duration": 30
+    },
+    {
+      "id": 4,
+      "tariff_id": 1,
+      "arrival": 15,
+      "duration": 15
+    },
+    {
+      "id": 5,
+      "tariff_id": 3,
+      "arrival": 20,
+      "duration": 15
+    },
+    {
+      "id": 6,
+      "tariff_id": 3,
+      "arrival": 25,
+      "duration": 60
+    },
+    {
+      "id": 7,
+      "tariff_id": 1,
+      "arrival": 30,
+      "duration": 15
+    },
+    {
+      "id": 8,
+      "tariff_id": 1,
+      "arrival": 35,
+      "duration": 30
+    },
+    {
+      "id": 9,
+      "tariff_id": 1,
+      "arrival": 40,
+      "duration": 15
+    },
+    {
+      "id": 10,
+      "tariff_id": 3,
+      "arrival": 45,
+      "duration": 30
+    },
+    {
+      "id": 11,
+      "tariff_id": 3,
+      "arrival": 50,
+      "duration": 60
+    },
+    {
+      "id": 12,
+      "tariff_id": 1,
+      "arrival": 55,
+      "duration": 60
+    },
+    {
+      "id": 13,
+      "tariff_id": 3,
+      "arrival": 60,
+      "duration": 45
+    },
+    {
+      "id": 14,
+      "tariff_id": 1,
+      "arrival": 65,
+      "duration": 30
+    },
+    {
+      "id": 15,
+      "tariff_id": 3,
+      "arrival": 70,
+      "duration": 60
+    },
+    {
+      "id": 16,
+      "tariff_id": 2,
+      "arrival": 75,
+      "duration": 45
+    },
+    {
+      "id": 17,
+      "tariff_id": 1,
+      "arrival": 80,
+      "duration": 30
+    },
+    {
+      "id": 18,
+      "tariff_id": 2,
+      "arrival": 85,
+      "duration": 15
+    },
+    {
+      "id": 19,
+      "tariff_id": 1,
+      "arrival": 90,
+      "duration": 60
+    },
+    {
+      "id": 20,
+      "tariff_id": 1,
+      "arrival": 95,
+      "duration": 45
+    },
+    {
+      "id": 21,
+      "tariff_id": 2,
+      "arrival": 100,
+      "duration": 45
+    },
+    {
+      "id": 22,
+      "tariff_id": 1,
+      "arrival": 105,
+      "duration": 60
+    },
+    {
+      "id": 23,
+      "tariff_id": 3,
+      "arrival": 110,
+      "duration": 15
+    },
+    {
+      "id": 24,
+      "tariff_id": 2,
+      "arrival": 115,
+      "duration": 15
+    },
+    {
+      "id": 25,
+      "tariff_id": 3,
+      "arrival": 120,
+      "duration": 45
+    },
+    {
+      "id": 26,
+      "tariff_id": 3,
+      "arrival": 125,
+      "duration": 45
+    },
+    {
+      "id": 27,
+      "tariff_id": 3,
+      "arrival": 130,
+      "duration": 30
+    },
+    {
+      "id": 28,
+      "tariff_id": 3,
+      "arrival": 135,
+      "duration": 15
+    },
+    {
+      "id": 29,
+      "tariff_id": 1,
+      "arrival": 140,
+      "duration": 30
+    },
+    {
+      "id": 30,
+      "tariff_id": 2,
+      "arrival": 145,
+      "duration": 15
+    },
+    {
+      "id": 31,
+      "tariff_id": 1,
+      "arrival": 150,
+      "duration": 15
+    },
+    {
+      "id": 32,
+      "tariff_id": 2,
+      "arrival": 155,
+      "duration": 45
+    },
+    {
+      "id": 33,
+      "tariff_id": 2,
+      "arrival": 160,
+      "duration": 45
+    },
+    {
+      "id": 34,
+      "tariff_id": 1,
+      "arrival": 165,
+      "duration": 45
+    },
+    {
+      "id": 35,
+      "tariff_id": 2,
+      "arrival": 170,
+      "duration": 30
+    },
+    {
+      "id": 36,
+      "tariff_id": 3,
+      "arrival": 175,
+      "duration": 45
+    },
+    {
+      "id": 37,
+      "tariff_id": 3,
+      "arrival": 180,
+      "duration": 15
+    },
+    {
+      "id": 38,
+      "tariff_id": 3,
+      "arrival": 185,
+      "duration": 30
+    },
+    {
+      "id": 39,
+      "tariff_id": 3,
+      "arrival": 190,
+      "duration": 30
+    },
+    {
+      "id": 40,
+      "tariff_id": 1,
+      "arrival": 195,
+      "duration": 60
+    },
+    {
+      "id": 41,
+      "tariff_id": 2,
+      "arrival": 200,
+      "duration": 45
+    },
+    {
+      "id": 42,
+      "tariff_id": 3,
+      "arrival": 205,
+      "duration": 30
+    },
+    {
+      "id": 43,
+      "tariff_id": 3,
+      "arrival": 210,
+      "duration": 45
+    },
+    {
+      "id": 44,
+      "tariff_id": 1,
+      "arrival": 215,
+      "duration": 30
+    },
+    {
+      "id": 45,
+      "tariff_id": 1,
+      "arrival": 220,
+      "duration": 45
+    },
+    {
+      "id": 46,
+      "tariff_id": 2,
+      "arrival": 225,
+      "duration": 45
+    },
+    {
+      "id": 47,
+      "tariff_id": 1,
+      "arrival": 230,
+      "duration": 30
+    },
+    {
+      "id": 48,
+      "tariff_id": 3,
+      "arrival": 235,
+      "duration": 45
+    },
+    {
+      "id": 49,
+      "tariff_id": 1,
+      "arrival": 240,
+      "duration": 60
+    },
+    {
+      "id": 50,
+      "tariff_id": 2,
+      "arrival": 245,
+      "duration": 60
+    },
+    {
+      "id": 51,
+      "tariff_id": 1,
+      "arrival": 250,
+      "duration": 45
+    },
+    {
+      "id": 52,
+      "tariff_id": 1,
+      "arrival": 255,
+      "duration": 30
+    },
+    {
+      "id": 53,
+      "tariff_id": 3,
+      "arrival": 260,
+      "duration": 45
+    },
+    {
+      "id": 54,
+      "tariff_id": 3,
+      "arrival": 265,
+      "duration": 60
+    },
+    {
+      "id": 55,
+      "tariff_id": 3,
+      "arrival": 270,
+      "duration": 60
+    },
+    {
+      "id": 56,
+      "tariff_id": 2,
+      "arrival": 275,
+      "duration": 30
+    },
+    {
+      "id": 57,
+      "tariff_id": 1,
+      "arrival": 280,
+      "duration": 60
+    },
+    {
+      "id": 58,
+      "tariff_id": 1,
+      "arrival": 285,
+      "duration": 15
+    },
+    {
+      "id": 59,
+      "tariff_id": 1,
+      "arrival": 290,
+      "duration": 30
+    },
+    {
+      "id": 60,
+      "tariff_id": 3,
+      "arrival": 295,
+      "duration": 30
+    },
+    {
+      "id": 61,
+      "tariff_id": 3,
+      "arrival": 300,
+      "duration": 60
+    },
+    {
+      "id": 62,
+      "tariff_id": 3,
+      "arrival": 305,
+      "duration": 15
+    },
+    {
+      "id": 63,
+      "tariff_id": 2,
+      "arrival": 310,
+      "duration": 60
+    },
+    {
+      "id": 64,
+      "tariff_id": 3,
+      "arrival": 315,
+      "duration": 60
+    },
+    {
+      "id": 65,
+      "tariff_id": 3,
+      "arrival": 320,
+      "duration": 45
+    },
+    {
+      "id": 66,
+      "tariff_id": 3,
+      "arrival": 325,
+      "duration": 15
+    },
+    {
+      "id": 67,
+      "tariff_id": 3,
+      "arrival": 330,
+      "duration": 15
+    },
+    {
+      "id": 68,
+      "tariff_id": 3,
+      "arrival": 335,
+      "duration": 45
+    },
+    {
+      "id": 69,
+      "tariff_id": 3,
+      "arrival": 340,
+      "duration": 45
+    },
+    {
+      "id": 70,
+      "tariff_id": 1,
+      "arrival": 345,
+      "duration": 45
+    },
+    {
+      "id": 71,
+      "tariff_id": 2,
+      "arrival": 350,
+      "duration": 30
+    },
+    {
+      "id": 72,
+      "tariff_id": 2,
+      "arrival": 355,
+      "duration": 15
+    },
+    {
+      "id": 73,
+      "tariff_id": 3,
+      "arrival": 360,
+      "duration": 45
+    },
+    {
+      "id": 74,
+      "tariff_id": 3,
+      "arrival": 365,
+      "duration": 30
+    },
+    {
+      "id": 75,
+      "tariff_id": 3,
+      "arrival": 370,
+      "duration": 15
+    },
+    {
+      "id": 76,
+      "tariff_id": 3,
+      "arrival": 375,
+      "duration": 45
+    },
+    {
+      "id": 77,
+      "tariff_id": 3,
+      "arrival": 380,
+      "duration": 30
+    },
+    {
+      "id": 78,
+      "tariff_id": 1,
+      "arrival": 385,
+      "duration": 45
+    },
+    {
+      "id": 79,
+      "tariff_id": 1,
+      "arrival": 390,
+      "duration": 15
+    },
+    {
+      "id": 80,
+      "tariff_id": 3,
+      "arrival": 395,
+      "duration": 45
+    },
+    {
+      "id": 81,
+      "tariff_id": 2,
+      "arrival": 400,
+      "duration": 15
+    },
+    {
+      "id": 82,
+      "tariff_id": 1,
+      "arrival": 405,
+      "duration": 45
+    },
+    {
+      "id": 83,
+      "tariff_id": 2,
+      "arrival": 410,
+      "duration": 30
+    },
+    {
+      "id": 84,
+      "tariff_id": 1,
+      "arrival": 415,
+      "duration": 30
+    },
+    {
+      "id": 85,
+      "tariff_id": 3,
+      "arrival": 420,
+      "duration": 15
+    },
+    {
+      "id": 86,
+      "tariff_id": 1,
+      "arrival": 425,
+      "duration": 60
+    },
+    {
+      "id": 87,
+      "tariff_id": 1,
+      "arrival": 430,
+      "duration": 30
+    },
+    {
+      "id": 88,
+      "tariff_id": 1,
+      "arrival": 435,
+      "duration": 60
+    },
+    {
+      "id": 89,
+      "tariff_id": 3,
+      "arrival": 440,
+      "duration": 30
+    },
+    {
+      "id": 90,
+      "tariff_id": 2,
+      "arrival": 445,
+      "duration": 60
+    },
+    {
+      "id": 91,
+      "tariff_id": 1,
+      "arrival": 450,
+      "duration": 30
+    },
+    {
+      "id": 92,
+      "tariff_id": 3,
+      "arrival": 455,
+      "duration": 45
+    },
+    {
+      "id": 93,
+      "tariff_id": 2,
+      "arrival": 460,
+      "duration": 45
+    },
+    {
+      "id": 94,
+      "tariff_id": 2,
+      "arrival": 465,
+      "duration": 60
+    },
+    {
+      "id": 95,
+      "tariff_id": 1,
+      "arrival": 470,
+      "duration": 30
+    },
+    {
+      "id": 96,
+      "tariff_id": 1,
+      "arrival": 475,
+      "duration": 15
+    },
+    {
+      "id": 97,
+      "tariff_id": 2,
+      "arrival": 480,
+      "duration": 15
+    },
+    {
+      "id": 98,
+      "tariff_id": 3,
+      "arrival": 485,
+      "duration": 30
+    },
+    {
+      "id": 99,
+      "tariff_id": 3,
+      "arrival": 490,
+      "duration": 30
+    },
+    {
+      "id": 100,
+      "tariff_id": 1,
+      "arrival": 495,
+      "duration": 15
+    },
+    {
+      "id": 101,
+      "tariff_id": 3,
+      "arrival": 500,
+      "duration": 15
+    },
+    {
+      "id": 102,
+      "tariff_id": 1,
+      "arrival": 505,
+      "duration": 15
+    },
+    {
+      "id": 103,
+      "tariff_id": 1,
+      "arrival": 510,
+      "duration": 45
+    },
+    {
+      "id": 104,
+      "tariff_id": 1,
+      "arrival": 515,
+      "duration": 30
+    },
+    {
+      "id": 105,
+      "tariff_id": 2,
+      "arrival": 520,
+      "duration": 60
+    },
+    {
+      "id": 106,
+      "tariff_id": 1,
+      "arrival": 525,
+      "duration": 30
+    },
+    {
+      "id": 107,
+      "tariff_id": 3,
+      "arrival": 530,
+      "duration": 60
+    },
+    {
+      "id": 108,
+      "tariff_id": 1,
+      "arrival": 535,
+      "duration": 60
+    },
+    {
+      "id": 109,
+      "tariff_id": 2,
+      "arrival": 540,
+      "duration": 30
+    },
+    {
+      "id": 110,
+      "tariff_id": 1,
+      "arrival": 545,
+      "duration": 15
+    },
+    {
+      "id": 111,
+      "tariff_id": 3,
+      "arrival": 550,
+      "duration": 60
+    },
+    {
+      "id": 112,
+      "tariff_id": 2,
+      "arrival": 555,
+      "duration": 60
+    },
+    {
+      "id": 113,
+      "tariff_id": 2,
+      "arrival": 560,
+      "duration": 60
+    },
+    {
+      "id": 114,
+      "tariff_id": 3,
+      "arrival": 565,
+      "duration": 15
+    },
+    {
+      "id": 115,
+      "tariff_id": 3,
+      "arrival": 570,
+      "duration": 15
+    },
+    {
+      "id": 116,
+      "tariff_id": 1,
+      "arrival": 575,
+      "duration": 60
+    },
+    {
+      "id": 117,
+      "tariff_id": 3,
+      "arrival": 580,
+      "duration": 45
+    },
+    {
+      "id": 118,
+      "tariff_id": 1,
+      "arrival": 585,
+      "duration": 30
+    },
+    {
+      "id": 119,
+      "tariff_id": 1,
+      "arrival": 590,
+      "duration": 30
+    },
+    {
+      "id": 120,
+      "tariff_id": 3,
+      "arrival": 595,
+      "duration": 60
+    }
+  ]
+}

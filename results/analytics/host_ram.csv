@@ -1,0 +1,10 @@
+﻿host,strategy,ram_pct
+Узел 1,First Fit,75.48
+Узел 2,First Fit,63.50
+Узел 3,First Fit,73.08
+Узел 1,Best Fit,71.29
+Узел 2,Best Fit,73.08
+Узел 3,Best Fit,71.49
+Узел 1,Worst Fit,65.30
+Узел 2,Worst Fit,51.52
+Узел 3,Worst Fit,67.49

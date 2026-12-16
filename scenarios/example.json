@@ -1,0 +1,20 @@
+{
+  "retry_minutes": 5,
+  "max_wait_minutes": 20,
+  "hosts": [
+    {"id": 1, "capacity": [4, 8192, 102400]},
+    {"id": 2, "capacity": [8, 16384, 204800]}
+  ],
+  "tariffs": [
+    {"id": 1, "game": "Minecraft", "resources": [2, 4096, 20480], "hourly_price": 5},
+    {"id": 2, "game": "Rust", "resources": [4, 12288, 51200], "hourly_price": 15}
+  ],
+  "requests": [
+    {"id": 1, "tariff_id": 1, "arrival": 0, "duration": 15},
+    {"id": 2, "tariff_id": 2, "arrival": 0, "duration": 30},
+    {"id": 3, "tariff_id": 1, "arrival": 1, "duration": 10},
+    {"id": 4, "tariff_id": 2, "arrival": 2, "duration": 10},
+    {"id": 5, "tariff_id": 1, "arrival": 3, "duration": 5},
+    {"id": 6, "tariff_id": 1, "arrival": 40, "duration": 5, "fail_start": true}
+  ]
+}
